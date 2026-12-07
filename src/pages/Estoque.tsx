@@ -30,7 +30,7 @@ export default function Estoque() {
     return filtered.sort((a,b) => order === 'menor-preco' ? a.price - b.price : order === 'maior-preco' ? b.price - a.price : b.yearModel - a.yearModel)
   }, [search, make, transmission, maxPrice, order])
   return <>
-    <PageIntro eyebrow="CARISMA AUTOMÓVEIS" title="Encontre o carro certo para você.">Explore os veículos, compare características e descubra sua próxima conquista.</PageIntro>
+    <PageIntro eyebrow="CARISMA AUTOMÓVEIS" title="Nosso Estoque">Encontre o veículo ideal para você. Explore nossas ações e descubra sua próxima conquista</PageIntro>
     <section className="section section-soft"><div className="container"><DemoNotice/>
       <div className="inventory-layout">
         <aside className={`filters-panel ${filtersOpen ? 'filters-open' : ''}`} aria-label="Filtros de veículos">
